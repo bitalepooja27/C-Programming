@@ -1,0 +1,36 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+void display(int iNo)
+{
+    int icnt=0;
+    for(icnt=1; icnt<=iNo; icnt=icnt+2)
+    {
+    printf("%d ",icnt);
+    }
+    printf("\n");
+    
+
+}
+int main()
+{
+    int ivalue=0;
+    printf("enter the frequency..\n");
+    scanf("%d",&ivalue);
+    display(ivalue);
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+    return EXIT_SUCCESS;
+}
